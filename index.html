@@ -1,10 +1,126 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Page</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crypto Withdrawal Demo</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+    }
+
+    .header {
+        background: #111827;
+        color: white;
+        padding: 18px 25px;
+        font-size: 22px;
+        font-weight: bold;
+    }
+
+    .demo {
+        background: #fff3cd;
+        color: #856404;
+        text-align: center;
+        padding: 10px;
+        font-weight: bold;
+    }
+
+    .box {
+        max-width: 450px;
+        margin: 45px auto;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 3px 15px rgba(0,0,0,.1);
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    label {
+        display: block;
+        margin-top: 18px;
+        margin-bottom: 7px;
+        font-weight: bold;
+    }
+
+    input, select {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 13px;
+        border: 1px solid #ccc;
+        border-radius: 7px;
+        font-size: 15px;
+    }
+
+    button {
+        width: 100%;
+        margin-top: 25px;
+        padding: 14px;
+        border: none;
+        border-radius: 7px;
+        background: #2563eb;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    .note {
+        margin-top: 20px;
+        font-size: 13px;
+        color: #666;
+        text-align: center;
+    }
+</style>
 </head>
+
 <body>
-    <h1>Welcome!</h1>
-    <p>This is my first webpage.</p>
+
+<div class="header">
+    Crypto Wallet
+</div>
+
+<div class="demo">
+    DEMO / PRACTICE PAGE — NOT A REAL EXCHANGE
+</div>
+
+<div class="box">
+
+    <h2>Withdraw Funds</h2>
+
+    <label>Asset</label>
+    <select>
+        <option>USDT</option>
+        <option>BTC</option>
+        <option>ETH</option>
+    </select>
+
+    <label>Withdrawal Address</label>
+    <input type="text" placeholder="Enter demo wallet address">
+
+    <label>Amount</label>
+    <input type="number" placeholder="Enter amount">
+
+    <button onclick="demoMessage()">
+        Withdraw (Demo)
+    </button>
+
+    <div class="note">
+        This is a fictional demonstration page.
+        No real transaction will be processed.
+    </div>
+
+</div>
+
+<script>
+function demoMessage() {
+    alert("Demo only — no real withdrawal has been made.");
+}
+</script>
+
 </body>
 </html>
